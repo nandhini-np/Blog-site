@@ -22,35 +22,6 @@ A responsive, feature-rich blogging platform with user authentication, post crea
 - **Social Sharing**: Share posts via Web Share API or clipboard
 - **Newsletter Subscription**: Email collection for updates
 
-## Deployment on GitHub Pages
-
-### Steps to Deploy:
-
-1. **Create a GitHub Repository**
-   - Go to GitHub and create a new repository named `blog-site`
-   - Make sure it's set to public (required for free GitHub Pages)
-
-2. **Upload Files to GitHub**
-   - Clone your repository locally
-   - Copy all the files from this project into the repository folder
-   - Commit and push the changes to GitHub
-
-3. **Enable GitHub Pages**
-   - Go to your repository on GitHub
-   - Click on **Settings** tab
-   - Scroll down to **Pages** section in the left sidebar
-   - Under **Source**, select **Deploy from a branch**
-   - Select the **main** branch and root folder
-   - Click **Save**
-
-4. **Access Your Live Site**
-   - After a few minutes, your site will be available at:
-   `https://[your-username].github.io/blog-site`
-
-### Custom Domain (Optional)
-- Buy a domain from a provider like Namecheap, GoDaddy, etc.
-- In your repository Settings > Pages, add your custom domain
-- Configure DNS records with your domain provider
 
 ## Local Development
 
